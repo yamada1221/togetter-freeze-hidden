@@ -31,8 +31,12 @@ function run(entry, scenario, before = previous) {
       globalThis.fetch = async input => {
         const url = String(input); requests.push(url);
         const json = (data, status = 200) => new Response(JSON.stringify(data), { status });
-        if (url === 'https://api.fxtwitter.com/2/profile/X') {
-          return scenario === 'control-failure' ? json({}, 503) : json({ code: 200, user: { screen_name: 'X' } });
+        const control = url.match(/^https:\/\/api\.fxtwitter\.com\/2\/profile\/(X|XDevelopers|github)$/);
+        if (control) {
+          if (scenario === 'control-failure') return json({}, 503);
+          // FxTwitter has answered "User not found" for @X on some days while other accounts worked.
+          if (scenario === 'control-x-missing' && control[1] === 'X') return json({ code: 404, message: 'User not found' }, 404);
+          return json({ code: 200, user: { screen_name: control[1] } });
         }
         if (url === 'https://togetter.com/ranking' || url === 'https://togetter.com/hot') {
           return new Response(Array.from({ length: 6 }, (_, i) => '<a href="/li/' + (100 + i) + '">ranking</a>').join(''),
@@ -95,6 +99,12 @@ for (const entry of ['updateFrozenUsers.js', 'update.js']) {
     assert.equal(result.requests.filter(url => url.includes('/comments')).length, 5);
     assert.ok(!result.requests.includes('https://togetter.com/hot'));
     assert.ok(!result.requests.some(url => url.includes('/105/')));
+  });
+  test(`${entry}: one control account answering "User not found" does not stop the update`, () => {
+    const result = run(entry, 'control-x-missing');
+    assert.equal(result.status, 0, result.stdout + result.stderr);
+    assert.deepEqual(JSON.parse(result.output).frozen_users, ['old', 'suspended']);
+    assert.ok(result.requests.includes('https://api.fxtwitter.com/2/profile/XDevelopers'));
   });
   test(`${entry}: a genuinely missing file can be created on first run`, () => {
     const result = run(entry, 'normal', null);

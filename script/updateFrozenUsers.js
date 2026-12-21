@@ -9,6 +9,10 @@ const FX_BASE_URL = 'https://api.fxtwitter.com/2/profile/';
 const USER_AGENT = 'togetter-freeze-hidden/1.1 (+https://github.com/yamada1221/togetter-freeze-hidden)';
 const HISTORY_STATUSES = new Set(['previously_listed', 'suspended', 'not_found_pending', 'not_found', 'active']);
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
+// Well-known accounts used to confirm FxTwitter is answering correctly. FxTwitter
+// sometimes answers "User not found" for one healthy account, so one active
+// answer from any of them is enough; all of them failing still stops the run.
+export const CONTROL_ACCOUNTS = ['X', 'XDevelopers', 'github'];
 
 export function isValidXScreenName(name) {
   return /^[A-Za-z0-9_]{1,15}$/.test(String(name || ''));
@@ -203,11 +207,18 @@ export function buildOutput(frozenUsers, now = new Date(), history) {
   return output;
 }
 
-export async function main() {
-  const control = await probeXUser('X');
-  if (control.status !== 'active') {
-    throw new Error(`FxTwitterの正常性確認に失敗しました: ${control.detail}`);
+export async function checkFxTwitterHealth(probe = probeXUser) {
+  const failures = [];
+  for (const screenName of CONTROL_ACCOUNTS) {
+    const result = await probe(screenName);
+    if (result.status === 'active') return;
+    failures.push(`${screenName}: ${result.detail}`);
   }
+  throw new Error(`FxTwitterの正常性確認に失敗しました: ${failures.join(' / ')}`);
+}
+
+export async function main() {
+  await checkFxTwitterHealth();
 
   let state = { hidden: new Map(), history: new Map() };
   try {

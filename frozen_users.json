@@ -3,7 +3,6 @@
   "source": "togetter-ranking-top5",
   "frozen_users": [
     "_denev_",
-    "08_Reader",
     "1siss1",
     "3sZVvsCU54FZFMf",
     "aaru_yamamoto",
@@ -23,14 +22,10 @@
     "Charlie3_y",
     "ChE82106",
     "chikuwa_the_2nd",
-    "cmigs0115",
     "Daiji75",
-    "DKing_Yuichi",
     "endesky",
     "FKADT1gpvLVS4wi",
-    "Flow_Birds",
     "fsheep",
-    "fusa1316",
     "g2xv5z",
     "GameOkiraku",
     "GG4B7W6LDwrR8I2",
@@ -41,12 +36,8 @@
     "hanataray",
     "HarumoJ1969",
     "hevo037",
-    "higahara",
     "JaH0Ol3WkkTh0Ad",
     "JIT_MIRUMIRU",
-    "jk_1976",
-    "jt9876543",
-    "K9866125678033",
     "kande12379",
     "KANETANOID",
     "kapibarap",
@@ -72,31 +63,20 @@
     "musikmochi",
     "nakosanblog",
     "nameoverman",
-    "nasuyamanasu39",
-    "nekosuketarosu",
     "nixsia",
     "nuYTi2CWFs26258",
-    "OffBlack1",
     "onaramasters",
     "Opel_Signum",
     "oumasanx",
-    "oyamahirok",
-    "p0l4l0RPwJkGu6Z",
-    "paranoiaVista",
-    "Parmigiano_r",
     "piano9241",
     "ponzoo2you",
-    "porukusuXX",
     "prata_0123",
-    "qisi264125",
     "Rg00E",
-    "Roasted_Meat102",
     "rrecter",
     "sakusakutoux3",
     "SashimiShoyu7",
     "shaowspective",
     "shiba_zzZ",
-    "ShiraishiGento",
     "stillsnash",
     "su_giryo_ta",
     "suckminesuck",
@@ -116,7 +96,6 @@
     "Uw4c1AehB74N3IO",
     "voyageurforce",
     "VRAM01K",
-    "wHozrPpLuqR09za",
     "XCommentators",
     "XEX158264",
     "Yamano_te",
@@ -214,6 +193,18 @@
       ]
     },
     {
+      "screen_name": "_myake",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "_piepiemaru",
       "status": "active",
       "last_checked": "2026-12-24",
@@ -249,7 +240,7 @@
     },
     {
       "screen_name": "08_Reader",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -267,6 +258,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -473,6 +468,18 @@
       ]
     },
     {
+      "screen_name": "4Sk2l5QSpYoH9cM",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "555mofu_mofu",
       "status": "active",
       "last_checked": "2026-12-21",
@@ -521,7 +528,7 @@
     {
       "screen_name": "6qltce",
       "status": "active",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-23",
@@ -600,8 +607,8 @@
     },
     {
       "screen_name": "AbendFest",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-24",
@@ -634,8 +641,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "ACPP_DangerMine",
@@ -741,8 +753,8 @@
     },
     {
       "screen_name": "ai88536865",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -759,8 +771,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "aki_tama",
@@ -1148,8 +1165,8 @@
     },
     {
       "screen_name": "AriaSub",
-      "status": "active",
-      "last_checked": "2026-12-07",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-05",
@@ -1162,8 +1179,13 @@
         {
           "date": "2026-12-07",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "AS76233370",
@@ -1374,8 +1396,8 @@
     },
     {
       "screen_name": "bh9zcw",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -1384,8 +1406,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "birdhead163",
@@ -1450,8 +1477,8 @@
     },
     {
       "screen_name": "blau_vogel",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-29",
@@ -1468,8 +1495,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "BLUE_MayLily_ME",
@@ -1621,6 +1653,18 @@
       ]
     },
     {
+      "screen_name": "BUTAREI954",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "byandew",
       "status": "active",
       "last_checked": "2026-12-07",
@@ -1645,7 +1689,7 @@
     },
     {
       "screen_name": "bygzam_ma08s",
-      "status": "not_found_pending",
+      "status": "suspended",
       "last_checked": "2026-12-26",
       "last_listed_before_migration": "2026-11-08",
       "events": [
@@ -1716,9 +1760,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "suspended"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "bzhbD1fGeL0E3P5",
@@ -1911,6 +1958,18 @@
       ]
     },
     {
+      "screen_name": "Chloe_TW6",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "chord_380",
       "status": "active",
       "last_checked": "2026-12-24",
@@ -1954,7 +2013,7 @@
     },
     {
       "screen_name": "cmigs0115",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -1964,6 +2023,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -2034,6 +2097,18 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "d_doridori",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "D7LCOW7eii4wyRs",
@@ -2367,7 +2442,7 @@
     {
       "screen_name": "digitaleazy",
       "status": "active",
-      "last_checked": "2026-12-15",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-06",
@@ -2381,7 +2456,7 @@
     },
     {
       "screen_name": "DKing_Yuichi",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -2399,6 +2474,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -2419,8 +2498,8 @@
     },
     {
       "screen_name": "Dol_Paula",
-      "status": "active",
-      "last_checked": "2026-12-22",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-24",
@@ -2429,8 +2508,13 @@
         {
           "date": "2026-11-25",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "DoomDrakeV",
@@ -2588,7 +2672,7 @@
     },
     {
       "screen_name": "e_kuma3",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -2602,9 +2686,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "easy1916",
@@ -2658,6 +2745,18 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "emesukuea",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "endesky",
@@ -2854,7 +2953,7 @@
     },
     {
       "screen_name": "fizzbang_alvitr",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -2876,9 +2975,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "FKADT1gpvLVS4wi",
@@ -2916,6 +3018,18 @@
       ]
     },
     {
+      "screen_name": "FKFWfoYmYA26033",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "florida_nyan",
       "status": "active",
       "last_checked": "2026-12-24",
@@ -2932,7 +3046,7 @@
     },
     {
       "screen_name": "Flow_Birds",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -2970,6 +3084,10 @@
         {
           "date": "2026-12-24",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -3131,7 +3249,7 @@
     },
     {
       "screen_name": "fusa1316",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -3141,6 +3259,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -3184,15 +3306,18 @@
     },
     {
       "screen_name": "Gaityu",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "GameOkiraku",
@@ -3744,6 +3869,18 @@
       ]
     },
     {
+      "screen_name": "Hajasi",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "hakaba_hakisute",
       "status": "not_found",
       "last_checked": "2026-12-26",
@@ -4098,7 +4235,7 @@
     },
     {
       "screen_name": "higahara",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -4108,6 +4245,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -4203,6 +4344,18 @@
       "not_found_since": "2026-12-26"
     },
     {
+      "screen_name": "hiyoyo03",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "hizen31415",
       "status": "active",
       "last_checked": "2026-11-25",
@@ -4257,9 +4410,21 @@
       "not_found_since": "2026-12-26"
     },
     {
+      "screen_name": "I8242",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "ibaiba12",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-18",
@@ -4276,8 +4441,13 @@
         {
           "date": "2026-12-21",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "iE97RLHbMQGiKEH",
@@ -4346,8 +4516,8 @@
     },
     {
       "screen_name": "ikiteru_kedama",
-      "status": "active",
-      "last_checked": "2026-12-15",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-23",
@@ -4356,13 +4526,18 @@
         {
           "date": "2026-11-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "ilovetawawa",
-      "status": "active",
-      "last_checked": "2026-12-23",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-05",
@@ -4391,8 +4566,13 @@
         {
           "date": "2026-12-23",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "Insite",
@@ -4757,7 +4937,7 @@
     },
     {
       "screen_name": "jk_1976",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -4775,12 +4955,16 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
     {
       "screen_name": "jt9876543",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -4798,6 +4982,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -4818,8 +5006,8 @@
     },
     {
       "screen_name": "k_brown_3900",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-27",
@@ -4852,8 +5040,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "k1n0t0t0r1",
@@ -4872,7 +5065,7 @@
     },
     {
       "screen_name": "K9866125678033",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -4882,6 +5075,10 @@
         {
           "date": "2026-12-24",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -4948,8 +5145,8 @@
     },
     {
       "screen_name": "kamironi_jp",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -4958,8 +5155,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "kanbaru",
@@ -5229,6 +5431,18 @@
       ]
     },
     {
+      "screen_name": "kELeUggqmhnggvV",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "kg_tkmn",
       "status": "active",
       "last_checked": "2026-12-06",
@@ -5382,6 +5596,21 @@
     },
     {
       "screen_name": "kisahara1",
+      "status": "active",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "screen_name": "kitasys",
       "status": "not_found_pending",
       "last_checked": "2026-12-26",
       "events": [
@@ -5421,6 +5650,18 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "kondra713ff",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "Konpekin",
@@ -5554,7 +5795,7 @@
     },
     {
       "screen_name": "kototama2",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -5572,9 +5813,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "kouidumi",
@@ -6393,8 +6637,8 @@
     },
     {
       "screen_name": "mayoiga",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-23",
@@ -6423,8 +6667,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "mc_perry",
@@ -6751,7 +7000,7 @@
     },
     {
       "screen_name": "Mo37Tak",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -6765,9 +7014,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "mo9534156",
@@ -6881,8 +7133,8 @@
     },
     {
       "screen_name": "motto_motomoto",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -6891,8 +7143,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "mottokigan",
@@ -7095,7 +7352,7 @@
     {
       "screen_name": "mym161_55",
       "status": "active",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-27",
@@ -7259,7 +7516,7 @@
     },
     {
       "screen_name": "nasuyamanasu39",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -7269,8 +7526,24 @@
         {
           "date": "2026-12-23",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "NDm6C",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "ne_sake",
@@ -7304,8 +7577,8 @@
     },
     {
       "screen_name": "negi__",
-      "status": "active",
-      "last_checked": "2026-12-23",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-02",
@@ -7314,8 +7587,13 @@
         {
           "date": "2026-12-05",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "negisamurai",
@@ -7364,7 +7642,7 @@
     },
     {
       "screen_name": "nekosuketarosu",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -7374,6 +7652,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -7496,15 +7778,18 @@
     },
     {
       "screen_name": "nkltsl2",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "nob_asahi",
@@ -7707,7 +7992,7 @@
     },
     {
       "screen_name": "OffBlack1",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -7717,8 +8002,24 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "okirakutyunen",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "onaramasters",
@@ -7891,7 +8192,7 @@
     },
     {
       "screen_name": "oyamahirok",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -7913,12 +8214,16 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
     {
       "screen_name": "p0l4l0RPwJkGu6Z",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -7928,6 +8233,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -7980,7 +8289,7 @@
     },
     {
       "screen_name": "paranoiaVista",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -7990,12 +8299,16 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
     {
       "screen_name": "Parmigiano_r",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -8017,6 +8330,10 @@
         {
           "date": "2026-12-24",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -8061,6 +8378,18 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "Penntyann9",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "phil3687",
@@ -8194,8 +8523,8 @@
     },
     {
       "screen_name": "PMBeard",
-      "status": "active",
-      "last_checked": "2026-12-23",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -8204,12 +8533,17 @@
         {
           "date": "2026-12-23",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "ponzoo2you",
-      "status": "not_found_pending",
+      "status": "suspended",
       "last_checked": "2026-12-26",
       "last_listed_before_migration": "2026-10-21",
       "events": [
@@ -8268,9 +8602,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "suspended"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "pooh3_oyasumi",
@@ -8289,7 +8626,7 @@
     },
     {
       "screen_name": "porukusuXX",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -8299,6 +8636,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -8415,7 +8756,7 @@
     },
     {
       "screen_name": "qisi264125",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -8433,6 +8774,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -8545,8 +8890,8 @@
     },
     {
       "screen_name": "rest_of_curry",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -8555,8 +8900,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "Rg00E",
@@ -8667,7 +9017,7 @@
     },
     {
       "screen_name": "Roasted_Meat102",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -8677,6 +9027,10 @@
         {
           "date": "2026-12-24",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -8694,6 +9048,18 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "ropesm",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "rrecter",
@@ -9078,9 +9444,21 @@
       ]
     },
     {
+      "screen_name": "Sarter_heathen",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "saru_soba_",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-13",
@@ -9093,8 +9471,13 @@
         {
           "date": "2026-11-20",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "SashimiShoyu7",
@@ -9121,8 +9504,8 @@
     },
     {
       "screen_name": "sasisusesoin",
-      "status": "active",
-      "last_checked": "2026-12-09",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-18",
@@ -9131,8 +9514,13 @@
         {
           "date": "2026-11-20",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "satosan_oidame",
@@ -9339,8 +9727,8 @@
     },
     {
       "screen_name": "shiki_master",
-      "status": "active",
-      "last_checked": "2026-12-21",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-24",
@@ -9357,8 +9745,13 @@
         {
           "date": "2026-12-15",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "shimanonno",
@@ -9404,7 +9797,7 @@
     },
     {
       "screen_name": "ShiraishiGento",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -9458,6 +9851,10 @@
         {
           "date": "2026-12-24",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -9621,8 +10018,8 @@
     },
     {
       "screen_name": "silverfleetmoon",
-      "status": "active",
-      "last_checked": "2026-12-23",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -9631,8 +10028,13 @@
         {
           "date": "2026-12-23",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "sionchr",
@@ -9677,9 +10079,21 @@
       ]
     },
     {
+      "screen_name": "SLDUDN121383",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "sleep_sheep2010",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -9688,8 +10102,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "sliver_king",
@@ -9781,7 +10200,7 @@
     },
     {
       "screen_name": "sortani375086",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -9811,9 +10230,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "sou_sitaku",
@@ -9969,8 +10391,8 @@
     },
     {
       "screen_name": "suckaso",
-      "status": "active",
-      "last_checked": "2026-12-24",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-11-23",
@@ -9991,8 +10413,13 @@
         {
           "date": "2026-12-24",
           "status": "active"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
         }
-      ]
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "suckminesuck",
@@ -10384,7 +10811,7 @@
       ]
     },
     {
-      "screen_name": "tamago915",
+      "screen_name": "tamachi365",
       "status": "not_found_pending",
       "last_checked": "2026-12-26",
       "events": [
@@ -10394,6 +10821,21 @@
         }
       ],
       "not_found_since": "2026-12-26"
+    },
+    {
+      "screen_name": "tamago915",
+      "status": "active",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
+        }
+      ]
     },
     {
       "screen_name": "tantantan1126",
@@ -10531,6 +10973,18 @@
       ]
     },
     {
+      "screen_name": "TG63789340",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "tgttr4",
       "status": "not_found",
       "last_checked": "2026-12-26",
@@ -10627,7 +11081,7 @@
       ]
     },
     {
-      "screen_name": "TL11M06G30o80Bo",
+      "screen_name": "TINMIL1",
       "status": "not_found_pending",
       "last_checked": "2026-12-26",
       "events": [
@@ -10637,6 +11091,21 @@
         }
       ],
       "not_found_since": "2026-12-26"
+    },
+    {
+      "screen_name": "TL11M06G30o80Bo",
+      "status": "active",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
+        }
+      ]
     },
     {
       "screen_name": "TM61564002",
@@ -10768,9 +11237,21 @@
       ]
     },
     {
+      "screen_name": "togetogeonly",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "Togetternly",
       "status": "active",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-23",
@@ -11135,6 +11616,18 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "Turkis_Mond",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "tX2TcmUZqhoNxUm",
@@ -11512,6 +12005,18 @@
       ]
     },
     {
+      "screen_name": "wanuwanu5",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
+    },
+    {
       "screen_name": "water20",
       "status": "active",
       "last_checked": "2026-12-11",
@@ -11558,7 +12063,7 @@
     },
     {
       "screen_name": "wHozrPpLuqR09za",
-      "status": "not_found",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
@@ -11592,6 +12097,10 @@
         {
           "date": "2026-12-26",
           "status": "not_found"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
       ]
     },
@@ -11669,7 +12178,7 @@
     },
     {
       "screen_name": "XCommentators",
-      "status": "not_found_pending",
+      "status": "suspended",
       "last_checked": "2026-12-26",
       "last_listed_before_migration": "2026-11-10",
       "events": [
@@ -11760,9 +12269,12 @@
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "suspended"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "XEX158264",
@@ -11971,15 +12483,18 @@
     },
     {
       "screen_name": "ytetiot",
-      "status": "not_found_pending",
+      "status": "active",
       "last_checked": "2026-12-26",
       "events": [
         {
           "date": "2026-12-26",
           "status": "not_found_pending"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "active"
         }
-      ],
-      "not_found_since": "2026-12-26"
+      ]
     },
     {
       "screen_name": "yu_ku_yu_ku",
@@ -12044,6 +12559,18 @@
           "status": "active"
         }
       ]
+    },
+    {
+      "screen_name": "YUIMARU_BETA",
+      "status": "not_found_pending",
+      "last_checked": "2026-12-26",
+      "events": [
+        {
+          "date": "2026-12-26",
+          "status": "not_found_pending"
+        }
+      ],
+      "not_found_since": "2026-12-26"
     },
     {
       "screen_name": "yuki_obana",
